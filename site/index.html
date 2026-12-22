@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XyaFlow 学习工作台 — 下载与使用说明</title>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./demo.css?v=4" />
+</head>
+<body>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="./logo.svg?v=4" alt="XyaFlow 学习工作台" />
+        <span class="brand-full">XyaFlow <span class="brand-sub">学习工作台</span></span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#preview">功能演示</a>
+        <a href="#features">核心亮点</a>
+        <a href="#guide">使用指南</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="nav-actions">
+        <a id="nav-download-btn" class="btn btn-primary btn-sm" href="#download">立即下载</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div id="site-announcement" class="announcement-bar hidden">
+      <div class="container announcement-inner">
+        <span class="pill pill-warn">平台公告</span>
+        <span id="site-announcement-text"></span>
+      </div>
+    </div>
+
+    <!-- Centered Calm Hero -->
+    <section class="hero" id="download">
+      <div class="container hero-center">
+        <div class="hero-pill">
+          <span id="hero-version">v0.9.1</span>
+          <span class="pill-sep">·</span>
+          <span id="hero-date">Windows 10/11 (64位)</span>
+          <span class="pill-sep">·</span>
+          <span class="pill-ok-text">免费免激活</span>
+        </div>
+
+        <h1>更清晰、更安心的<br /><span class="hero-highlight">XyaFlow 自主学习工作台</span></h1>
+        <p class="hero-lead">
+          高分屏清晰界面，自动核实平台真实完成进度，支持 AI 辅助读题填答且绝不自动交卷。
+        </p>
+
+        <div class="hero-actions">
+          <a id="btn-primary-download" class="btn btn-primary btn-lg" href="./downloads/XiaoyaCourseHelper-Setup-v0.9.1.exe" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>下载 Windows 安装包</span>
+          </a>
+          <a class="btn btn-secondary btn-lg" href="#preview">体验交互演示</a>
+        </div>
+
+        <div class="meta-strip">
+          <span id="meta-filename">Windows 安装包</span>
+          <span class="meta-dot">·</span>
+          <span id="meta-size">约 41 MB · 无需管理员权限</span>
+          <span class="meta-dot">·</span>
+          <span>覆盖安装自动保留原记录</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Live Interactive Workbench Stage -->
+    <section class="section section-alt" id="preview">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">实景交互演示</span>
+          <h2>安装前，先在这里直接点一点体验</h2>
+          <p>支持浅瓷白与曜石深色实时切换，点击界面中的按钮和题目即可体验完整流程。</p>
+        </div>
+
+        <div class="demo-section">
+          <div class="demo-toolbar">
+            <div class="demo-scene-tabs" role="tablist" aria-label="交互演示场景">
+              <button class="demo-scene-tab active" type="button" role="tab" aria-selected="true" data-scene="queue">
+                <span class="scene-dot"></span>
+                <span>智能队列 · 4× 播放与核验</span>
+                <span class="scene-progress" aria-hidden="true"></span>
+              </button>
+              <button class="demo-scene-tab" type="button" role="tab" aria-selected="false" data-scene="quiz">
+                <span class="scene-dot"></span>
+                <span>AI 答题 · 分栏回填与回读</span>
+                <span class="scene-progress" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <div class="demo-controls">
+              <button id="demo-theme-switch" class="demo-ctrl-btn" type="button" title="切换浅瓷白与曜石深色外观">
+                <span class="ctrl-theme-label">曜石深色</span>
+              </button>
+              <button id="demo-play-toggle" class="demo-ctrl-btn" type="button" aria-pressed="true">
+                <span id="demo-play-label">暂停演示</span>
+              </button>
+              <button id="demo-replay-btn" class="demo-ctrl-btn" type="button" title="从头重播当前演示">重播</button>
+            </div>
+          </div>
+
+          <div id="demo-window" class="demo-window" data-theme="light">
+            <div class="demo-titlebar">
+              <div class="demo-title-left">
+                <img src="./logo.svg?v=4" alt="" class="demo-win-icon" />
+                <span class="demo-win-name">XyaFlow 学习工作台</span>
+                <span id="demo-ver-badge" class="demo-win-ver">v0.9.1</span>
+                <span class="demo-live-pill"><i class="live-pulse"></i>实时交互演示</span>
+              </div>
+              <div class="demo-win-controls" aria-hidden="true">
+                <span><svg viewBox="0 0 10 10"><path d="M1 5h8" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                <span><svg viewBox="0 0 10 10"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+                <span><svg viewBox="0 0 10 10"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.2"/></svg></span>
+              </div>
+            </div>
+
+            <div class="demo-app">
+              <aside class="demo-rail">
+                <div class="demo-rail-brand">
+                  <img src="./logo.svg?v=4" alt="" />
+                  <div>
+                    <div class="demo-rail-title">XyaFlow</div>
+                    <div id="demo-rail-ver" class="demo-rail-sub">v0.9.1 · 多校通用</div>
+                  </div>
+                </div>
+
+                <div class="demo-rail-group">学习工作台</div>
+                <nav class="demo-rail-nav" aria-label="演示工作台导航">
+                  <button class="demo-nav-item active" type="button" data-nav="queue">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><polygon points="10 8.5 16 12 10 15.5 10 8.5" fill="currentColor" stroke="none"/></svg>
+                    <span>学习队列</span>
+                    <em id="demo-count-queue" class="demo-badge">5</em>
+                  </button>
+                  <button class="demo-nav-item" type="button" data-nav="done">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    <span>已完成</span>
+                    <em id="demo-count-done" class="demo-badge demo-badge-ok">2</em>
+                  </button>
+                  <button class="demo-nav-item" type="button" data-nav="quiz">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3l1.9 5.3L19 10.2l-5.1 1.9L12 17.4l-1.9-5.3L5 10.2l5.1-1.9L12 3z"/></svg>
+                    <span>AI 答题</span>
+                    <em id="demo-count-quiz" class="demo-badge">3</em>
+                  </button>
+                </nav>
+
+                <div class="demo-rail-group">账号与系统</div>
+                <div class="demo-rail-meta">
+                  <div class="demo-rail-row"><i class="dot-ok"></i>账号与登录</div>
+                  <div class="demo-rail-row">切换学校</div>
+                  <div class="demo-rail-row">反馈与检查更新</div>
+                </div>
+
+                <div class="demo-rail-foot">
+                  <span class="demo-shield">本机加密 · 不自动交卷</span>
+                  <button id="demo-rail-theme" class="demo-theme-icon" type="button" title="切换浅瓷白 / 曜石深色" aria-label="切换浅色或深色外观"></button>
+                </div>
+              </aside>
+
+              <div class="demo-canvas">
+                <div class="demo-canvas-head">
+                  <div class="demo-canvas-title-wrap">
+                    <strong id="demo-page-title">学习队列</strong>
+                    <span id="demo-page-sub">严格依据平台 100% 进度与完成标记核验</span>
+                  </div>
+                  <span class="demo-acct-pill"><i class="dot-ok"></i>账号 139••••08</span>
+                </div>
+
+                <div id="demo-main-body" class="demo-main-body"></div>
+
+                <div class="demo-statusbar">
+                  <div class="demo-status-left">
+                    <span id="demo-status-dot" class="status-pulse"></span>
+                    <span id="demo-status-text">正在初始化演示工作台…</span>
+                  </div>
+                  <div class="demo-status-right">
+                    <span id="demo-status-pill" class="demo-mini-pill">交互演示</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p id="demo-narration-text" class="demo-narration">
+            正在演示 4× 自主观看、短片尾自动降 2× 保护与离页复查归档流程
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Borderless Editorial Highlights & Trust Pillars -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">核心亮点</span>
+          <h2>省心看课，安心答题</h2>
+          <p>围绕日常自主学习与测验场景打磨，告别繁琐配置与模糊旧界面。</p>
+        </div>
+
+        <div class="editorial-grid">
+          <article class="editorial-item">
+            <div class="editorial-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </div>
+            <h3>智能倍速与防漏判保护</h3>
+            <p>默认 4 倍速稳定播放，遇到短片尾或进度停滞自动降速保护，支持随时暂停与断点续播。</p>
+          </article>
+
+          <article class="editorial-item">
+            <div class="editorial-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3>只认平台真实完成记录</h3>
+            <p>确认进度 100%、出现完成标记并离页复查通过后才归档，手动作业自动跳过防误触。</p>
+          </article>
+
+          <article class="editorial-item">
+            <div class="editorial-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="10" y1="4" x2="10" y2="20"/></svg>
+            </div>
+            <h3>分栏 AI 答题，绝不自动交卷</h3>
+            <p>左右分栏完整对照题干与选项，支持单选、多选、判断与填空，最终由你核对交卷。</p>
+          </article>
+
+          <article class="editorial-item">
+            <div class="editorial-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>账号密码只存在本机</h3>
+            <p>登录账号与 AI 密钥均经 Windows 系统级加密保存在本地电脑，不上传任何服务器。</p>
+          </article>
+
+          <article class="editorial-item">
+            <div class="editorial-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+            </div>
+            <h3>多校通用，升级不丢记录</h3>
+            <p>支持拓展更多小雅高校，软件内随时可提交适配反馈；覆盖安装新版自动保留原有进度。</p>
+          </article>
+
+          <article class="editorial-item">
+            <div class="editorial-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>免费免激活，深浅随心切换</h3>
+            <p>无需繁琐激活步骤，打开即可使用；高分屏清晰锐利，夜间宿舍一键切换曜石深色。</p>
+          </article>
+        </div>
+
+        <div class="trust-pillars" id="trust">
+          <div class="trust-pillar">
+            <div class="trust-num">只留本机</div>
+            <p>学校账号、密码与学习断点全程留在你自己的电脑里，不上传云端。</p>
+          </div>
+          <div class="trust-pillar">
+            <div class="trust-num">不自动交卷</div>
+            <p>AI 只负责读题和填写参考选项，最终是否提交永远由你亲自确认。</p>
+          </div>
+          <div class="trust-pillar">
+            <div class="trust-num">免费免激活</div>
+            <p>没有卡密弹窗与复杂配置，安装完成后登录小雅账号即可直接使用。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple 3-Step User Guide (no CLI / SHA-256 clutter) -->
+    <section class="section section-alt" id="guide">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">使用指南</span>
+          <h2>三步安装，打开就能用</h2>
+          <p>无需电脑管理员权限，旧版用户也可无损保留原有记录。</p>
+        </div>
+
+        <div class="steps-open">
+          <div class="step-open">
+            <span class="step-idx">01</span>
+            <h3>下载并双击安装</h3>
+            <p>点击页面顶部按钮下载安装包并双击运行，无需管理员密码，自动创建桌面快捷方式。</p>
+          </div>
+          <div class="step-open">
+            <span class="step-idx">02</span>
+            <h3>安全提示正常放行</h3>
+            <p>若 Windows 弹出「已保护你的电脑」，点击弹窗中的<strong>更多信息 → 仍要运行</strong>即可正常继续。</p>
+          </div>
+          <div class="step-open">
+            <span class="step-idx">03</span>
+            <h3>登录即用，覆盖升级留数据</h3>
+            <p>打开后选择学校并登录即可使用；日后收到更新提醒直接覆盖安装，原有设置和进度不会丢失。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plain-Language FAQ -->
+    <section class="section" id="faq">
+      <div class="container narrow-wrap">
+        <div class="section-head">
+          <span class="kicker">常见问题</span>
+          <h2>使用前你可能关心的几个问题</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>安装时 Windows 提示“已保护你的电脑”安全吗？</summary>
+            <p>正常现象。免费个人软件未购买商业签名证书时会触发 Windows 安全提醒，点击「更多信息 → 仍要运行」即可；如需核查源码或文件完整性，可在页脚进入开发者与校验区查看。</p>
+          </details>
+          <details class="faq-item">
+            <summary>会上传我的学校账号、密码或学习记录吗？</summary>
+            <p>不会。账号密码与 AI 密钥都只经 Windows 本机加密保存在你的电脑里，绝不上传服务器；软件内可选的匿名使用计数也可以随时一键关闭。</p>
+          </details>
+          <details class="faq-item">
+            <summary>列表里找不到我的学校，或者换新版会丢进度吗？</summary>
+            <p>可在软件内点击「反馈与社区」告诉我们学校名称与登录网址，我们会尽快补充适配；同电脑覆盖安装新版本时，原有设置、队列和已完成记录都会自动保留。</p>
+          </details>
+          <details class="faq-item">
+            <summary>AI 答题需要额外付费吗？会自动交卷吗？</summary>
+            <p>软件完全免费，AI 答题只需填入你自己的 DeepSeek 密钥即可使用（不填也不影响正常看课）。软件只会回填参考答案并逐题复核，绝不自动点击交卷。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Updates -->
+    <section class="section section-alt" id="changelog">
+      <div class="container narrow-wrap">
+        <div class="section-head">
+          <span class="kicker">版本记录</span>
+          <h2>最新更新内容</h2>
+        </div>
+
+        <div class="changelog-card">
+          <div class="changelog-head">
+            <strong id="cl-version">v0.9.1</strong>
+            <span id="cl-date" class="muted">2026-12-22</span>
+          </div>
+          <ul id="cl-list">
+            <li>正在加载版本更新清单…</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>XyaFlow 学习工作台 · 面向小雅学习平台的第三方自主学习辅助工具</div>
+        <div class="footer-links">
+          <span class="muted">Windows 10 / 11 (64位) · 需 Microsoft Edge</span>
+          <a id="footer-icp" class="footer-link hidden" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+      </div>
+
+      <div class="footer-dev">
+        <span class="muted">开发者与开源校验：</span>
+        <a id="footer-github-link" class="footer-link hidden" href="#" target="_blank" rel="noopener noreferrer">GitHub 源码与部署文档</a>
+        <details class="footer-verify">
+          <summary>查看安装包 SHA-256 校验</summary>
+          <div class="footer-verify-body">
+            <div class="code-field">
+              <div class="code-label">
+                <span>安装包 SHA-256</span>
+                <button id="btn-copy-sha" class="copy-btn" type="button">复制指纹</button>
+              </div>
+              <code id="sha-value">将在发布构建完成后自动填入 64 位 SHA-256 校验值</code>
+            </div>
+            <div class="code-field">
+              <div class="code-label">
+                <span>PowerShell 核对命令</span>
+                <button id="btn-copy-cmd" class="copy-btn" type="button">复制命令</button>
+              </div>
+              <code id="ps-cmd">Get-FileHash .\XiaoyaCourseHelper-Setup-v0.9.1.exe -Algorithm SHA256</code>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./demo.js?v=4"></script>
+  <script src="./app.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+name: 功能建议
+description: 提出新功能、体验优化或更多模型接入建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      placeholder: 简要描述你的使用场景和痛点
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案
+      placeholder: 你希望界面或流程如何表现？
+    validations:
+      required: true

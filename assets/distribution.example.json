@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "access_mode": "open",
+  "update_url": "https://xiaoya.example.com/version.json",
+  "portal_url": "https://xiaoya.example.com/",
+  "license_url": "https://xiaoya.example.com/api/license",
+  "telemetry_url": "https://xiaoya.example.com/api/telemetry/heartbeat",
+  "feedback_url": "https://xiaoya.example.com/api/feedback",
+  "github_url": "https://github.com/your-username/XyaFlow",
+  "community_url": "https://github.com/your-username/XyaFlow/discussions",
+  "channel": "stable"
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="automation_description">仅在你点击一键切号后，读取小雅智能助手控件并尝试退出、选择学校、填写与单次登录。验证码及未知页面由你处理，不截图、不录屏、不操作其他应用。可在浮条停止或系统设置关闭。</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#0A7F80</item>
+        <item name="android:statusBarColor">#F2F6FA</item>
+        <item name="android:navigationBarColor">#F2F6FA</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

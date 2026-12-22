@@ -1,0 +1,36 @@
+name: 申请适配新高校
+description: 为你的学校申请加入 XyaFlow 学习工作台高校配置（请勿附带学号或密码）
+title: "[高校适配] "
+labels: ["school-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提交适配申请！请**切勿**在 Issue 中粘贴学号、密码、Cookie 或个人隐私信息。
+        如果你愿意花 3 分钟提交 JSON 配置 PR，请参考 [CONTRIBUTING.md](../../CONTRIBUTING.md)。
+  - type: input
+    id: school_name
+    attributes:
+      label: 学校名称与简称
+      placeholder: 例如：武汉理工大学（武理工）
+    validations:
+      required: true
+  - type: input
+    id: learning_host
+    attributes:
+      label: 学习平台域名（仅主机名）
+      placeholder: 例如：whut.ai-augmented.com
+    validations:
+      required: true
+  - type: input
+    id: auth_host
+    attributes:
+      label: OAuth 登录域名（如与默认相同可填 infra.ai-augmented.com）
+      placeholder: infra.ai-augmented.com
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充说明（如登录流程特殊提示、是否愿意协助测试）
+      placeholder: 可选：说明是否有统一身份认证跳转或验证码细节

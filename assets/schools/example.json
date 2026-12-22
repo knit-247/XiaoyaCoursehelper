@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "example",
+  "name": "示例高校（请配置学校站点）",
+  "short_name": "示例高校",
+  "learning_host": "example.ai-augmented.com",
+  "auth_host": "infra.ai-augmented.com",
+  "entry_path": "/app/jx-web/mycourse",
+  "login_path": "/app/auth/oauth2/login",
+  "callback_path": "/api/jw-starcmooc/user/authorCallback",
+  "oauth_client_id": "xy_client_example",
+  "oauth_school_id": "10000",
+  "verified": false,
+  "contributor": "内置模板"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "latest_version": "0.9.1",
+  "released_at": "2026-12-22",
+  "installer_name": "XiaoyaCourseHelper-Setup-v0.9.1.exe",
+  "download_url": "https://xiaoya.xyaflow.top/downloads/XiaoyaCourseHelper-Setup-v0.9.1.exe",
+  "portal_url": "https://xiaoya.xyaflow.top/",
+  "sha256": "5ae77a08a6e49f0b337fe8c7759add3e78bccbe701cff6d6e86e22b998c26f4c",
+  "size_mb": 41.0,
+  "min_supported_version": "0.8.0",
+  "repo_url": "https://github.com/knit-247/XiaoyaCoursehelper",
+  "icp_number": "蜀ICP备2026083166号-1",
+  "announcement": "",
+  "changelog": [
+    "全新升级为 XyaFlow 学习工作台与折页 X 图标，桌面端、快捷方式与下载官网视觉统一",
+    "官网新增可直接点击体验的实时功能演示，支持浅瓷白与曜石深色切换，正文说明更简洁易懂",
+    "支持本机扩展高校配置，同电脑覆盖升级自动保留原有设置、队列与学习进度",
+    "免费免激活直入使用，优化测试与构建稳定性，安装后登录小雅账号即可开始学习"
+  ]
+}

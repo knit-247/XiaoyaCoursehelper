@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:minHeight="64dp"
+    android:paddingStart="16dp" android:paddingEnd="16dp"
+    android:paddingTop="10dp" android:paddingBottom="10dp" android:background="#F2F6FA">
+    <TextView android:id="@+id/candidate_title"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#12304D" android:textSize="16sp" android:textStyle="bold"
+        android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/candidate_detail"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#42576B" android:textSize="13sp"
+        android:maxLines="2" android:ellipsize="end" />
+</LinearLayout>

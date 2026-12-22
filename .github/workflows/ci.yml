@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  unit-tests:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Run base model tests (isolated process)
+        run: python -m unittest -v tests.test_models
+
+      - name: Run core and multi-school tests
+        run: |
+          python -m unittest -v tests.test_credentials tests.test_licensing tests.test_local_data tests.test_runtime tests.test_deepseek tests.test_account_identity tests.test_account_switch tests.test_quiz_commands tests.test_schools
+
+      - name: Run desktop self-check
+        run: python app.py --self-check
